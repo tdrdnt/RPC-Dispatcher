@@ -1,0 +1,1 @@
+Registered service: AP=/hello -> Call=.pipes/hello_pipe_in, Return=.pipes/hello_pipe_out

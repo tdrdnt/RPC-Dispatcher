@@ -1,0 +1,5 @@
+Hello from func()
+Hello from func()
+Hello from func()
+Hello from func()
+Hello from func()
